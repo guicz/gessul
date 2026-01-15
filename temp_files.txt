@@ -1,0 +1,14 @@
+total 740K
+4.0K drwxrwxr-x  3 gesul gesul 4.0K Mar 26 14:49 forros
+4.0K drwxrwxr-x 10 gesul gesul 4.0K Mar 26 14:36 .
+ 40K -rw-rw----  1 gesul gesul  39K Mar 26 14:36 DIVISÓRIAS.jpg
+4.0K drwxrwxr-x  3 gesul gesul 4.0K Mar 26 14:35 drywall
+656K -rw-rw----  1 gesul gesul 656K Mar 26 14:35 Closet_.jpg
+4.0K drwxrwx---  7 gesul gesul 4.0K Mar 26 14:24 ..
+4.0K drwxrwxr-x  3 gesul gesul 4.0K Mar 26 14:21 isolamento
+4.0K drwxrwxr-x  3 gesul gesul 4.0K Mar 26 14:21 reformas
+4.0K drwxrwxr-x  3 gesul gesul 4.0K Mar 26 14:21 steelframe
+4.0K drwxrwxr-x  2 gesul gesul 4.0K Mar 26 14:21 uploads
+4.0K drwxrwxr-x  2 gesul gesul 4.0K Feb 27 16:37 pintura
+4.0K -rwxrwxr-x  1 gesul gesul  116 Feb 27 15:24 README.md
+4.0K drwxrwxr-x  2 gesul gesul 4.0K Feb 27 11:50 paredes

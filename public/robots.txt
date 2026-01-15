@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gesulgesso.com.br/sitemap.xml
